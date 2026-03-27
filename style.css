@@ -1,0 +1,252 @@
+/* Corpo do site*/
+body{
+    margin:0;
+    min-height:100vh;
+    background: radial-gradient(circle,#ff758f,#FFF4E2);
+}
+
+/*Topo do site e menu*/
+.titulo{
+    color:white;
+    padding:20px;
+    text-align:center;
+    font-size:25px;
+}
+
+.menu{
+    display:flex;
+    justify-content:center;
+    margin-top:20px;
+    background:#ff4d6d;
+    border-radius:15px;
+    margin:0 20px;
+}
+.menu ul{
+    display:flex;
+    gap:300px;
+    list-style:none;
+    padding:15px;
+}
+.menu a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    transition:0.3s;
+}
+.menu:hover{
+    color:#ff4d6d;
+    box-shadow:#ff758f;
+}
+
+
+
+.mini-foto{
+    width:130px;       
+    height:130px;
+    object-fit:cover;  
+    vertical-align:middle;
+    margin:5px;
+}
+
+/*Abas*/
+.sobrenos{
+    padding:20px;
+    border-radius:15px;
+    color:white;
+    background:linear-gradient(to left, rgb(191, 140, 140),#ff4d6d);
+    margin: 0 100px;
+    margin-top: 65px;
+    max-width: 1200px;
+}
+
+
+/*titulo*/
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Arial', sans-serif;
+}
+/*titulo*/
+.wrapper{
+    position:relative;
+    width:300px;
+    height:200px;
+}
+
+.sobrevocê{
+    padding:20px;
+    border-radius:15px;
+    color:#ff4d6d;
+    background:white;
+    margin:0 100px;
+    margin-top:65px;
+    max-width:1200px;
+}
+
+.video-bg{
+    background: radial-gradient(circle,#FFF4E2,#ff758f,);
+    display:block;
+    margin: 100px;
+    border-radius:15px;
+    max-width:100%;
+    margin-top:65px;
+    text-align: center;
+    padding: 20px;
+}
+.video {
+    display: block;
+    margin: auto;
+    border-radius: 15px;
+    max-width: 100%;
+}
+
+.fim{
+    padding:20px;
+    border-radius:15px;
+    color:#ff4d6d;
+    background:white;
+    margin:0 100px;
+    margin-top:65px;
+    max-width:1200px;
+
+}
+
+
+
+/* container da carta (coloca no final do site) */
+.carta-container{
+    margin-top:80px;
+    display:flex;
+    justify-content:center;
+}
+
+/* área da carta */
+.wrapper{
+    position:relative;
+    width:300px;
+    height:200px;
+    overflow:hidden;
+}
+
+/* envelope */
+.envelope{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:#ff4d6d;
+    border-radius:10px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* carta */
+.letter{
+    position:absolute;
+    width:90%;
+    height:150px;
+    background:white;
+    left:5%;
+    bottom:-140px;
+    border-radius:5px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:10px;
+    transition:0.6s;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    gap:8px;
+}
+
+.letter p{
+    font-size:18px;
+    color:#333;
+    font-weight:bold;
+}
+
+/* tampa do envelope */
+.lid{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:#ff758f;
+    clip-path:polygon(0 0,100% 0,50% 50%);
+    transform-origin:top;
+    transition:0.5s;
+}
+
+/* botão */
+.button{
+    margin-top:20px;
+    text-align:center;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:20px;
+    background:#ff4d6d;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#ff1e4d;
+}
+
+/* animação abrir */
+.wrapper.open .lid{
+    transform:rotateX(180deg);
+}
+
+.wrapper.open .letter{
+    transform:translateY(-160px);
+}
+
+/* hearts (ajustado pra não cobrir o site inteiro) */
+.hearts{
+    position:relative;
+    width:100%;
+    height:200px;
+    pointer-events:none;
+}
+
+.hearts span{
+    position:absolute;
+    color:#ff4d6d;
+    font-size:25px;
+    bottom:-50px;
+    animation: subir 15s linear infinite;
+}
+
+
+/* posições diferentes */
+.hearts span:nth-child(1){ left:10%; animation-duration:8s;}
+.hearts span:nth-child(2){ left:25%; animation-duration:10s;}
+.hearts span:nth-child(3){ left:40%; animation-duration:7s;}
+.hearts span:nth-child(4){ left:60%; animation-duration:11s;}
+.hearts span:nth-child(5){ left:75%; animation-duration:9s;}
+.hearts span:nth-child(6){ left:90%; animation-duration:12s;}
+.hearts span:nth-child(7){ left:10%; animation-duration:8s;}
+.hearts span:nth-child(8){ left:25%; animation-duration:10s;}
+.hearts span:nth-child(9){ left:40%; animation-duration:7s;}
+.hearts span:nth-child(10){ left:60%; animation-duration:13s;}
+.hearts span:nth-child(11){ left:75%; animation-duration:9s;}
+.hearts span:nth-child(12){ left:90%; animation-duration:15s;}
+
+@keyframes subir{
+    0%{
+        transform:translateY(0) scale(1);
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-200px) scale(1.5);
+        opacity:0;
+    }
+}
